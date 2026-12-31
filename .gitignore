@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local vector stores / databases
+chroma_db/
+*.sqlite3
+
+# Generated personal resumes / reports
+*_tailored.pdf
+*_tailored.md
+resume_analysis_report.md
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
